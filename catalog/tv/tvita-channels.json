@@ -4,11 +4,11 @@
       "id": "tvita-boomerang",
       "type": "tv",
       "name": "Boomerang",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/boomerang/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/boomerang/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/boomerang/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/boomerang/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/boomerang/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/boomerang/logo.png",
       "genres": [
         "Intrattenimento"
       ],
@@ -18,11 +18,11 @@
       "id": "tvita-cartoon-network",
       "type": "tv",
       "name": "Cartoon Network",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/cartoon-network/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/cartoon-network/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/cartoon-network/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/cartoon-network/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/cartoon-network/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/cartoon-network/logo.png",
       "genres": [
         "Intrattenimento"
       ],
@@ -32,11 +32,11 @@
       "id": "tvita-comedy-central",
       "type": "tv",
       "name": "Comedy Central",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/comedy-central/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/comedy-central/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/comedy-central/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/comedy-central/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/comedy-central/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/comedy-central/logo.png",
       "genres": [
         "Intrattenimento"
       ],
@@ -46,11 +46,11 @@
       "id": "tvita-deakids",
       "type": "tv",
       "name": "Deakids",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/deakids/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/deakids/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/deakids/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/deakids/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/deakids/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/deakids/logo.png",
       "genres": [
         "Intrattenimento"
       ],
@@ -60,11 +60,11 @@
       "id": "tvita-eurosport-1",
       "type": "tv",
       "name": "Eurosport 1",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-1/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-1/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-1/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-1/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-1/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-1/logo.png",
       "genres": [
         "Sport"
       ],
@@ -74,11 +74,11 @@
       "id": "tvita-eurosport-2",
       "type": "tv",
       "name": "Eurosport 2",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-2/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-2/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-2/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-2/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-2/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-2/logo.png",
       "genres": [
         "Sport"
       ],
@@ -88,11 +88,11 @@
       "id": "tvita-eurosport-3",
       "type": "tv",
       "name": "Eurosport 3",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-3/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-3/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-3/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-3/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-3/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-3/logo.png",
       "genres": [
         "Sport"
       ],
@@ -102,11 +102,11 @@
       "id": "tvita-eurosport-4",
       "type": "tv",
       "name": "Eurosport 4",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-4/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-4/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-4/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-4/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-4/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-4/logo.png",
       "genres": [
         "Sport"
       ],
@@ -116,11 +116,11 @@
       "id": "tvita-eurosport-5",
       "type": "tv",
       "name": "Eurosport 5",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-5/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-5/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-5/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-5/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-5/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-5/logo.png",
       "genres": [
         "Sport"
       ],
@@ -130,11 +130,11 @@
       "id": "tvita-eurosport-6",
       "type": "tv",
       "name": "Eurosport 6",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-6/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-6/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-6/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-6/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-6/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-6/logo.png",
       "genres": [
         "Sport"
       ],
@@ -144,11 +144,11 @@
       "id": "tvita-history-channel",
       "type": "tv",
       "name": "History Channel",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/history-channel/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/history-channel/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/history-channel/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/history-channel/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/history-channel/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/history-channel/logo.png",
       "genres": [
         "Intrattenimento"
       ],
@@ -158,11 +158,11 @@
       "id": "tvita-mtv",
       "type": "tv",
       "name": "MTV",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/mtv/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/mtv/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/mtv/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/mtv/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/mtv/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/mtv/logo.png",
       "genres": [
         "Intrattenimento"
       ],
@@ -172,11 +172,11 @@
       "id": "tvita-nick-jr",
       "type": "tv",
       "name": "Nick Jr",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nick-jr/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nick-jr/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nick-jr/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nick-jr/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nick-jr/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nick-jr/logo.png",
       "genres": [
         "Intrattenimento"
       ],
@@ -186,11 +186,11 @@
       "id": "tvita-nickelodeon",
       "type": "tv",
       "name": "Nickelodeon",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nickelodeon/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nickelodeon/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nickelodeon/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nickelodeon/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nickelodeon/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nickelodeon/logo.png",
       "genres": [
         "Intrattenimento"
       ],
@@ -200,11 +200,11 @@
       "id": "tvita-sky-adventure",
       "type": "tv",
       "name": "Sky Adventure",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-adventure/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-adventure/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-adventure/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-adventure/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-adventure/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-adventure/logo.png",
       "genres": [
         "Sky"
       ],
@@ -214,11 +214,11 @@
       "id": "tvita-sky-arte",
       "type": "tv",
       "name": "Sky Arte",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-arte/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-arte/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-arte/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-arte/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-arte/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-arte/logo.png",
       "genres": [
         "Sky"
       ],
@@ -228,11 +228,11 @@
       "id": "tvita-sky-atlantic",
       "type": "tv",
       "name": "Sky Atlantic",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-atlantic/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-atlantic/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-atlantic/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-atlantic/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-atlantic/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-atlantic/logo.png",
       "genres": [
         "Sky"
       ],
@@ -242,11 +242,11 @@
       "id": "tvita-sky-cinema-action",
       "type": "tv",
       "name": "Sky Cinema Action",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-action/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-action/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-action/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-action/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-action/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-action/logo.png",
       "genres": [
         "Cinema"
       ],
@@ -256,11 +256,11 @@
       "id": "tvita-sky-cinema-collection",
       "type": "tv",
       "name": "Sky Cinema Collection",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-collection/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-collection/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-collection/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-collection/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-collection/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-collection/logo.png",
       "genres": [
         "Cinema"
       ],
@@ -270,11 +270,11 @@
       "id": "tvita-sky-cinema-comedy",
       "type": "tv",
       "name": "Sky Cinema Comedy",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-comedy/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-comedy/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-comedy/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-comedy/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-comedy/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-comedy/logo.png",
       "genres": [
         "Cinema"
       ],
@@ -284,11 +284,11 @@
       "id": "tvita-sky-cinema-drama",
       "type": "tv",
       "name": "Sky Cinema Drama",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-drama/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-drama/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-drama/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-drama/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-drama/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-drama/logo.png",
       "genres": [
         "Cinema"
       ],
@@ -298,11 +298,11 @@
       "id": "tvita-sky-cinema-family",
       "type": "tv",
       "name": "Sky Cinema Family",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-family/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-family/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-family/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-family/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-family/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-family/logo.png",
       "genres": [
         "Cinema"
       ],
@@ -312,11 +312,11 @@
       "id": "tvita-sky-cinema-romance",
       "type": "tv",
       "name": "Sky Cinema Romance",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-romance/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-romance/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-romance/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-romance/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-romance/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-romance/logo.png",
       "genres": [
         "Cinema"
       ],
@@ -326,11 +326,11 @@
       "id": "tvita-sky-cinema-stories",
       "type": "tv",
       "name": "Sky Cinema Stories",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-stories/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-stories/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-stories/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-stories/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-stories/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-stories/logo.png",
       "genres": [
         "Cinema"
       ],
@@ -340,11 +340,11 @@
       "id": "tvita-sky-cinema-suspense",
       "type": "tv",
       "name": "Sky Cinema Suspense",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-suspense/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-suspense/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-suspense/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-suspense/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-suspense/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-suspense/logo.png",
       "genres": [
         "Cinema"
       ],
@@ -354,11 +354,11 @@
       "id": "tvita-sky-cinema-uno",
       "type": "tv",
       "name": "Sky Cinema Uno",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-uno/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-uno/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-uno/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-uno/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-uno/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-uno/logo.png",
       "genres": [
         "Cinema"
       ],
@@ -368,11 +368,11 @@
       "id": "tvita-sky-collection",
       "type": "tv",
       "name": "Sky Collection",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-collection/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-collection/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-collection/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-collection/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-collection/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-collection/logo.png",
       "genres": [
         "Sky"
       ],
@@ -382,11 +382,11 @@
       "id": "tvita-sky-crime",
       "type": "tv",
       "name": "Sky Crime",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-crime/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-crime/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-crime/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-crime/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-crime/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-crime/logo.png",
       "genres": [
         "Sky"
       ],
@@ -396,11 +396,11 @@
       "id": "tvita-sky-documentaries",
       "type": "tv",
       "name": "Sky Documentaries",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-documentaries/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-documentaries/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-documentaries/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-documentaries/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-documentaries/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-documentaries/logo.png",
       "genres": [
         "Sky"
       ],
@@ -410,11 +410,11 @@
       "id": "tvita-sky-investigation",
       "type": "tv",
       "name": "Sky Investigation",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-investigation/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-investigation/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-investigation/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-investigation/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-investigation/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-investigation/logo.png",
       "genres": [
         "Sky"
       ],
@@ -424,11 +424,11 @@
       "id": "tvita-sky-nature",
       "type": "tv",
       "name": "Sky Nature",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-nature/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-nature/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-nature/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-nature/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-nature/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-nature/logo.png",
       "genres": [
         "Sky"
       ],
@@ -438,11 +438,11 @@
       "id": "tvita-sky-serie",
       "type": "tv",
       "name": "Sky Serie",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-serie/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-serie/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-serie/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-serie/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-serie/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-serie/logo.png",
       "genres": [
         "Sky"
       ],
@@ -452,11 +452,11 @@
       "id": "tvita-sky-sport-24",
       "type": "tv",
       "name": "Sky Sport 24",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-24/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-24/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-24/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-24/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-24/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-24/logo.png",
       "genres": [
         "Sport"
       ],
@@ -466,11 +466,11 @@
       "id": "tvita-sky-sport-251",
       "type": "tv",
       "name": "Sky Sport 251",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-251/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-251/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-251/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-251/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-251/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-251/logo.png",
       "genres": [
         "Sport"
       ],
@@ -480,11 +480,11 @@
       "id": "tvita-sky-sport-252",
       "type": "tv",
       "name": "Sky Sport 252",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-252/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-252/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-252/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-252/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-252/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-252/logo.png",
       "genres": [
         "Sport"
       ],
@@ -494,11 +494,11 @@
       "id": "tvita-sky-sport-253",
       "type": "tv",
       "name": "Sky Sport 253",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-253/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-253/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-253/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-253/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-253/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-253/logo.png",
       "genres": [
         "Sport"
       ],
@@ -508,11 +508,11 @@
       "id": "tvita-sky-sport-254",
       "type": "tv",
       "name": "Sky Sport 254",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-254/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-254/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-254/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-254/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-254/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-254/logo.png",
       "genres": [
         "Sport"
       ],
@@ -522,11 +522,11 @@
       "id": "tvita-sky-sport-255",
       "type": "tv",
       "name": "Sky Sport 255",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-255/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-255/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-255/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-255/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-255/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-255/logo.png",
       "genres": [
         "Sport"
       ],
@@ -536,11 +536,11 @@
       "id": "tvita-sky-sport-256",
       "type": "tv",
       "name": "Sky Sport 256",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-256/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-256/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-256/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-256/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-256/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-256/logo.png",
       "genres": [
         "Sport"
       ],
@@ -550,11 +550,11 @@
       "id": "tvita-sky-sport-257",
       "type": "tv",
       "name": "Sky Sport 257",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-257/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-257/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-257/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-257/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-257/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-257/logo.png",
       "genres": [
         "Sport"
       ],
@@ -564,11 +564,11 @@
       "id": "tvita-sky-sport-258",
       "type": "tv",
       "name": "Sky Sport 258",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-258/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-258/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-258/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-258/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-258/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-258/logo.png",
       "genres": [
         "Sport"
       ],
@@ -578,11 +578,11 @@
       "id": "tvita-sky-sport-259",
       "type": "tv",
       "name": "Sky Sport 259",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-259/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-259/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-259/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-259/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-259/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-259/logo.png",
       "genres": [
         "Sport"
       ],
@@ -592,11 +592,11 @@
       "id": "tvita-sky-sport-arena",
       "type": "tv",
       "name": "Sky Sport Arena",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-arena/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-arena/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-arena/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-arena/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-arena/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-arena/logo.png",
       "genres": [
         "Sport"
       ],
@@ -606,11 +606,11 @@
       "id": "tvita-sky-sport-basket",
       "type": "tv",
       "name": "Sky Sport Basket",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-basket/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-basket/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-basket/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-basket/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-basket/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-basket/logo.png",
       "genres": [
         "Sport"
       ],
@@ -620,11 +620,11 @@
       "id": "tvita-sky-sport-calcio",
       "type": "tv",
       "name": "Sky Sport Calcio",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-calcio/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-calcio/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-calcio/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-calcio/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-calcio/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-calcio/logo.png",
       "genres": [
         "Sport"
       ],
@@ -634,11 +634,11 @@
       "id": "tvita-sky-sport-f1",
       "type": "tv",
       "name": "Sky Sport F1",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-f1/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-f1/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-f1/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-f1/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-f1/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-f1/logo.png",
       "genres": [
         "Sport"
       ],
@@ -648,11 +648,11 @@
       "id": "tvita-sky-sport-golf",
       "type": "tv",
       "name": "Sky Sport Golf",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-golf/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-golf/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-golf/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-golf/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-golf/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-golf/logo.png",
       "genres": [
         "Sport"
       ],
@@ -662,11 +662,11 @@
       "id": "tvita-sky-sport-legend",
       "type": "tv",
       "name": "Sky Sport Legend",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-legend/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-legend/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-legend/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-legend/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-legend/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-legend/logo.png",
       "genres": [
         "Sport"
       ],
@@ -676,11 +676,11 @@
       "id": "tvita-sky-sport-max",
       "type": "tv",
       "name": "Sky Sport Max",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-max/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-max/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-max/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-max/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-max/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-max/logo.png",
       "genres": [
         "Sport"
       ],
@@ -690,11 +690,11 @@
       "id": "tvita-sky-sport-mix",
       "type": "tv",
       "name": "Sky Sport Mix",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-mix/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-mix/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-mix/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-mix/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-mix/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-mix/logo.png",
       "genres": [
         "Sport"
       ],
@@ -704,11 +704,11 @@
       "id": "tvita-sky-sport-motogp",
       "type": "tv",
       "name": "Sky Sport MotoGP",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-motogp/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-motogp/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-motogp/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-motogp/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-motogp/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-motogp/logo.png",
       "genres": [
         "Sport"
       ],
@@ -718,11 +718,11 @@
       "id": "tvita-sky-sport-tennis",
       "type": "tv",
       "name": "Sky Sport Tennis",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-tennis/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-tennis/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-tennis/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-tennis/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-tennis/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-tennis/logo.png",
       "genres": [
         "Sport"
       ],
@@ -732,11 +732,11 @@
       "id": "tvita-sky-sport-uno",
       "type": "tv",
       "name": "Sky Sport Uno",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-uno/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-uno/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-uno/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-uno/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-uno/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-uno/logo.png",
       "genres": [
         "Sport"
       ],
@@ -746,11 +746,11 @@
       "id": "tvita-sky-tg24",
       "type": "tv",
       "name": "Sky TG24",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-tg24/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-tg24/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-tg24/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-tg24/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-tg24/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-tg24/logo.png",
       "genres": [
         "Sky"
       ],
@@ -760,11 +760,11 @@
       "id": "tvita-sky-uno-plus",
       "type": "tv",
       "name": "Sky Uno Plus",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-uno-plus/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-uno-plus/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-uno-plus/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-uno-plus/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-uno-plus/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-uno-plus/logo.png",
       "genres": [
         "Sky"
       ],
@@ -774,11 +774,11 @@
       "id": "tvita-sky-uno",
       "type": "tv",
       "name": "Sky Uno",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-uno/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-uno/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-uno/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-uno/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-uno/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-uno/logo.png",
       "genres": [
         "Sky"
       ],
@@ -788,11 +788,11 @@
       "id": "tvita-sky-voices",
       "type": "tv",
       "name": "Sky Voices",
-      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-voices/cover.png",
+      "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-voices/logo.png",
       "posterShape": "landscape",
       "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-voices/background.png",
       "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-voices/logo.png",
-      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-voices/cover.png",
+      "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-voices/logo.png",
       "genres": [
         "Sky"
       ],
