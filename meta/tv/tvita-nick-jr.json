@@ -3,11 +3,11 @@
     "id": "tvita-nick-jr",
     "type": "tv",
     "name": "Nick Jr",
-    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nick-jr/logo.png",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nick-jr/cover.png",
     "posterShape": "landscape",
     "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nick-jr/background.png",
     "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nick-jr/logo.png",
-    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nick-jr/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nick-jr/cover.png",
     "genres": [
       "Intrattenimento"
     ],
