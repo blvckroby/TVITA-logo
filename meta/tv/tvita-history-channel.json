@@ -3,11 +3,11 @@
     "id": "tvita-history-channel",
     "type": "tv",
     "name": "History Channel",
-    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/history-channel/cover.png",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/history-channel/logo.png",
     "posterShape": "landscape",
     "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/history-channel/background.png",
     "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/history-channel/logo.png",
-    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/history-channel/cover.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/history-channel/logo.png",
     "genres": [
       "Intrattenimento"
     ],
