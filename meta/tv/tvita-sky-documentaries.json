@@ -3,11 +3,11 @@
     "id": "tvita-sky-documentaries",
     "type": "tv",
     "name": "Sky Documentaries",
-    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-documentaries/cover.png",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-documentaries/logo.png",
     "posterShape": "landscape",
     "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-documentaries/background.png",
     "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-documentaries/logo.png",
-    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-documentaries/cover.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-documentaries/logo.png",
     "genres": [
       "Sky"
     ],
