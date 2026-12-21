@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "tvita-sky-cinema-suspense",
+    "type": "tv",
+    "name": "Sky Cinema Suspense",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-suspense/cover.png",
+    "posterShape": "landscape",
+    "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-suspense/background.png",
+    "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-suspense/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-suspense/cover.png",
+    "genres": [
+      "Cinema"
+    ],
+    "description": "Scheda grafica personalizzata di Sky Cinema Suspense. Catalogo visuale senza flussi video."
+  }
+}
