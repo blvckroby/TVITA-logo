@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "tvita-eurosport-3",
+    "type": "tv",
+    "name": "Eurosport 3",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-3/cover.png",
+    "posterShape": "landscape",
+    "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-3/background.png",
+    "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-3/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-3/cover.png",
+    "genres": [
+      "Sport"
+    ],
+    "description": "Scheda grafica personalizzata di Eurosport 3. Catalogo visuale senza flussi video."
+  }
+}
