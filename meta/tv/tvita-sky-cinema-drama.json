@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "tvita-sky-cinema-drama",
+    "type": "tv",
+    "name": "Sky Cinema Drama",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-drama/cover.png",
+    "posterShape": "landscape",
+    "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-drama/background.png",
+    "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-drama/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-drama/cover.png",
+    "genres": [
+      "Cinema"
+    ],
+    "description": "Scheda grafica personalizzata di Sky Cinema Drama. Catalogo visuale senza flussi video."
+  }
+}
