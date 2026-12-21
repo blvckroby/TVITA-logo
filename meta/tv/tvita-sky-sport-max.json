@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "tvita-sky-sport-max",
+    "type": "tv",
+    "name": "Sky Sport Max",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-max/cover.png",
+    "posterShape": "landscape",
+    "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-max/background.png",
+    "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-max/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-max/cover.png",
+    "genres": [
+      "Sport"
+    ],
+    "description": "Scheda grafica personalizzata di Sky Sport Max. Catalogo visuale senza flussi video."
+  }
+}
