@@ -3,11 +3,11 @@
     "id": "tvita-sky-sport-253",
     "type": "tv",
     "name": "Sky Sport 253",
-    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-253/cover.png",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-253/logo.png",
     "posterShape": "landscape",
     "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-253/background.png",
     "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-253/logo.png",
-    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-253/cover.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-253/logo.png",
     "genres": [
       "Sport"
     ],
