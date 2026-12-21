@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "tvita:history-channel",
+    "type": "tv",
+    "name": "History Channel",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/history-channel/cover.png",
+    "posterShape": "landscape",
+    "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/history-channel/background.png",
+    "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/history-channel/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/history-channel/cover.png",
+    "genres": [
+      "Intrattenimento"
+    ],
+    "description": "Scheda grafica personalizzata di History Channel. Catalogo visuale: nessun flusso video è fornito."
+  }
+}
