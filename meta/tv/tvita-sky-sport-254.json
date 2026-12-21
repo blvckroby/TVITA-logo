@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "tvita-sky-sport-254",
+    "type": "tv",
+    "name": "Sky Sport 254",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-254/cover.png",
+    "posterShape": "landscape",
+    "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-254/background.png",
+    "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-254/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-254/cover.png",
+    "genres": [
+      "Sport"
+    ],
+    "description": "Scheda grafica personalizzata di Sky Sport 254. Catalogo visuale senza flussi video."
+  }
+}
