@@ -3,11 +3,11 @@
     "id": "tvita-comedy-central",
     "type": "tv",
     "name": "Comedy Central",
-    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/comedy-central/cover.png",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/comedy-central/logo.png",
     "posterShape": "landscape",
     "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/comedy-central/background.png",
     "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/comedy-central/logo.png",
-    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/comedy-central/cover.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/comedy-central/logo.png",
     "genres": [
       "Intrattenimento"
     ],
