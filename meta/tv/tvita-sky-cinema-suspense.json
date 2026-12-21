@@ -3,11 +3,11 @@
     "id": "tvita-sky-cinema-suspense",
     "type": "tv",
     "name": "Sky Cinema Suspense",
-    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-suspense/cover.png",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-suspense/logo.png",
     "posterShape": "landscape",
     "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-suspense/background.png",
     "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-suspense/logo.png",
-    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-suspense/cover.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-suspense/logo.png",
     "genres": [
       "Cinema"
     ],
