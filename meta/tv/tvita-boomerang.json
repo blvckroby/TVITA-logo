@@ -3,11 +3,11 @@
     "id": "tvita-boomerang",
     "type": "tv",
     "name": "Boomerang",
-    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/boomerang/logo.png",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/boomerang/cover.png",
     "posterShape": "landscape",
     "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/boomerang/background.png",
     "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/boomerang/logo.png",
-    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/boomerang/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/boomerang/cover.png",
     "genres": [
       "Intrattenimento"
     ],
