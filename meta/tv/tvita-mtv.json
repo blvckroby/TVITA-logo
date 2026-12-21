@@ -3,11 +3,11 @@
     "id": "tvita-mtv",
     "type": "tv",
     "name": "MTV",
-    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/mtv/logo.png",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/mtv/cover.png",
     "posterShape": "landscape",
     "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/mtv/background.png",
     "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/mtv/logo.png",
-    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/mtv/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/mtv/cover.png",
     "genres": [
       "Intrattenimento"
     ],
