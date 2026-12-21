@@ -3,11 +3,11 @@
     "id": "tvita-cartoon-network",
     "type": "tv",
     "name": "Cartoon Network",
-    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/cartoon-network/logo.png",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/cartoon-network/cover.png",
     "posterShape": "landscape",
     "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/cartoon-network/background.png",
     "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/cartoon-network/logo.png",
-    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/cartoon-network/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/cartoon-network/cover.png",
     "genres": [
       "Intrattenimento"
     ],
