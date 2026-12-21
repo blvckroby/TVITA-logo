@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "tvita:nickelodeon",
+    "type": "tv",
+    "name": "Nickelodeon",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nickelodeon/cover.png",
+    "posterShape": "landscape",
+    "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nickelodeon/background.png",
+    "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nickelodeon/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nickelodeon/cover.png",
+    "genres": [
+      "Intrattenimento"
+    ],
+    "description": "Scheda grafica personalizzata di Nickelodeon. Catalogo visuale: nessun flusso video è fornito."
+  }
+}
