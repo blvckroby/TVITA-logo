@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "tvita:sky-arte",
+    "type": "tv",
+    "name": "Sky Arte",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-arte/cover.png",
+    "posterShape": "landscape",
+    "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-arte/background.png",
+    "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-arte/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-arte/cover.png",
+    "genres": [
+      "Sky"
+    ],
+    "description": "Scheda grafica personalizzata di Sky Arte. Catalogo visuale: nessun flusso video è fornito."
+  }
+}
