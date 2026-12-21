@@ -3,11 +3,11 @@
     "id": "tvita-eurosport-2",
     "type": "tv",
     "name": "Eurosport 2",
-    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-2/cover.png",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-2/logo.png",
     "posterShape": "landscape",
     "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-2/background.png",
     "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-2/logo.png",
-    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-2/cover.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-2/logo.png",
     "genres": [
       "Sport"
     ],
