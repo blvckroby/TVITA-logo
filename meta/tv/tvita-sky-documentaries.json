@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "tvita-sky-documentaries",
+    "type": "tv",
+    "name": "Sky Documentaries",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-documentaries/cover.png",
+    "posterShape": "landscape",
+    "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-documentaries/background.png",
+    "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-documentaries/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-documentaries/cover.png",
+    "genres": [
+      "Sky"
+    ],
+    "description": "Scheda grafica personalizzata di Sky Documentaries. Catalogo visuale senza flussi video."
+  }
+}
