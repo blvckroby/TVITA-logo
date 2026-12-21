@@ -1,0 +1,35 @@
+{
+  "id": "it.tvita.custom.channels",
+  "name": "TVITA · Custom Channel Catalog",
+  "version": "1.0.0",
+  "description": "Catalogo visuale di canali TV con artwork personalizzato. Non include stream o collegamenti di riproduzione.",
+  "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-24/logo.png",
+  "types": [
+    "tv"
+  ],
+  "idPrefixes": [
+    "tvita:"
+  ],
+  "resources": [
+    "catalog",
+    {
+      "name": "meta",
+      "types": [
+        "tv"
+      ],
+      "idPrefixes": [
+        "tvita:"
+      ]
+    }
+  ],
+  "catalogs": [
+    {
+      "type": "tv",
+      "id": "tvita-channels",
+      "name": "TVITA · Canali",
+      "extra": [],
+      "pageSize": 100,
+      "showInHome": true
+    }
+  ]
+}
