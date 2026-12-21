@@ -3,11 +3,11 @@
     "id": "tvita-sky-cinema-action",
     "type": "tv",
     "name": "Sky Cinema Action",
-    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-action/cover.png",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-action/logo.png",
     "posterShape": "landscape",
     "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-action/background.png",
     "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-action/logo.png",
-    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-action/cover.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-action/logo.png",
     "genres": [
       "Cinema"
     ],
