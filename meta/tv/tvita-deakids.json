@@ -3,11 +3,11 @@
     "id": "tvita-deakids",
     "type": "tv",
     "name": "Deakids",
-    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/deakids/logo.png",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/deakids/cover.png",
     "posterShape": "landscape",
     "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/deakids/background.png",
     "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/deakids/logo.png",
-    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/deakids/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/deakids/cover.png",
     "genres": [
       "Intrattenimento"
     ],
