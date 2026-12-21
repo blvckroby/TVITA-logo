@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "tvita-sky-cinema-stories",
+    "type": "tv",
+    "name": "Sky Cinema Stories",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-stories/cover.png",
+    "posterShape": "landscape",
+    "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-stories/background.png",
+    "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-stories/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-stories/cover.png",
+    "genres": [
+      "Cinema"
+    ],
+    "description": "Scheda grafica personalizzata di Sky Cinema Stories. Catalogo visuale senza flussi video."
+  }
+}
