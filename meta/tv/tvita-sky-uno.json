@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "tvita-sky-uno",
+    "type": "tv",
+    "name": "Sky Uno",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-uno/cover.png",
+    "posterShape": "landscape",
+    "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-uno/background.png",
+    "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-uno/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-uno/cover.png",
+    "genres": [
+      "Sky"
+    ],
+    "description": "Scheda grafica personalizzata di Sky Uno. Catalogo visuale senza flussi video."
+  }
+}
