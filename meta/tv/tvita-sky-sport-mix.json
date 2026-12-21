@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "tvita-sky-sport-mix",
+    "type": "tv",
+    "name": "Sky Sport Mix",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-mix/cover.png",
+    "posterShape": "landscape",
+    "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-mix/background.png",
+    "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-mix/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-mix/cover.png",
+    "genres": [
+      "Sport"
+    ],
+    "description": "Scheda grafica personalizzata di Sky Sport Mix. Catalogo visuale senza flussi video."
+  }
+}
