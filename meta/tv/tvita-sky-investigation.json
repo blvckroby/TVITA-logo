@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "tvita-sky-investigation",
+    "type": "tv",
+    "name": "Sky Investigation",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-investigation/cover.png",
+    "posterShape": "landscape",
+    "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-investigation/background.png",
+    "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-investigation/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-investigation/cover.png",
+    "genres": [
+      "Sky"
+    ],
+    "description": "Scheda grafica personalizzata di Sky Investigation. Catalogo visuale senza flussi video."
+  }
+}
