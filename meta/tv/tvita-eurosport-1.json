@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "tvita-eurosport-1",
+    "type": "tv",
+    "name": "Eurosport 1",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-1/cover.png",
+    "posterShape": "landscape",
+    "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-1/background.png",
+    "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-1/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-1/cover.png",
+    "genres": [
+      "Sport"
+    ],
+    "description": "Scheda grafica personalizzata di Eurosport 1. Catalogo visuale senza flussi video."
+  }
+}
