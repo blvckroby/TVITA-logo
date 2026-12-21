@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "tvita:sky-cinema-action",
+    "type": "tv",
+    "name": "Sky Cinema Action",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-action/cover.png",
+    "posterShape": "landscape",
+    "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-action/background.png",
+    "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-action/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-action/cover.png",
+    "genres": [
+      "Cinema"
+    ],
+    "description": "Scheda grafica personalizzata di Sky Cinema Action. Catalogo visuale: nessun flusso video è fornito."
+  }
+}
