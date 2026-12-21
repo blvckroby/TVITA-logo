@@ -3,11 +3,11 @@
     "id": "tvita-sky-nature",
     "type": "tv",
     "name": "Sky Nature",
-    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-nature/logo.png",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-nature/cover.png",
     "posterShape": "landscape",
     "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-nature/background.png",
     "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-nature/logo.png",
-    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-nature/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-nature/cover.png",
     "genres": [
       "Sky"
     ],
