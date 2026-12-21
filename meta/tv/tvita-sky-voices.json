@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "tvita-sky-voices",
+    "type": "tv",
+    "name": "Sky Voices",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-voices/cover.png",
+    "posterShape": "landscape",
+    "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-voices/background.png",
+    "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-voices/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-voices/cover.png",
+    "genres": [
+      "Sky"
+    ],
+    "description": "Scheda grafica personalizzata di Sky Voices. Catalogo visuale senza flussi video."
+  }
+}
