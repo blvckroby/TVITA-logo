@@ -1,7 +1,7 @@
 {
   "metas": [
     {
-      "id": "tvita:boomerang",
+      "id": "tvita-boomerang",
       "type": "tv",
       "name": "Boomerang",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/boomerang/cover.png",
@@ -15,7 +15,7 @@
       "description": "Scheda grafica personalizzata di Boomerang. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:cartoon-network",
+      "id": "tvita-cartoon-network",
       "type": "tv",
       "name": "Cartoon Network",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/cartoon-network/cover.png",
@@ -29,7 +29,7 @@
       "description": "Scheda grafica personalizzata di Cartoon Network. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:comedy-central",
+      "id": "tvita-comedy-central",
       "type": "tv",
       "name": "Comedy Central",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/comedy-central/cover.png",
@@ -43,7 +43,7 @@
       "description": "Scheda grafica personalizzata di Comedy Central. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:deakids",
+      "id": "tvita-deakids",
       "type": "tv",
       "name": "Deakids",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/deakids/cover.png",
@@ -57,7 +57,7 @@
       "description": "Scheda grafica personalizzata di Deakids. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:eurosport-1",
+      "id": "tvita-eurosport-1",
       "type": "tv",
       "name": "Eurosport 1",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-1/cover.png",
@@ -71,7 +71,7 @@
       "description": "Scheda grafica personalizzata di Eurosport 1. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:eurosport-2",
+      "id": "tvita-eurosport-2",
       "type": "tv",
       "name": "Eurosport 2",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-2/cover.png",
@@ -85,7 +85,7 @@
       "description": "Scheda grafica personalizzata di Eurosport 2. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:eurosport-3",
+      "id": "tvita-eurosport-3",
       "type": "tv",
       "name": "Eurosport 3",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-3/cover.png",
@@ -99,7 +99,7 @@
       "description": "Scheda grafica personalizzata di Eurosport 3. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:eurosport-4",
+      "id": "tvita-eurosport-4",
       "type": "tv",
       "name": "Eurosport 4",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-4/cover.png",
@@ -113,7 +113,7 @@
       "description": "Scheda grafica personalizzata di Eurosport 4. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:eurosport-5",
+      "id": "tvita-eurosport-5",
       "type": "tv",
       "name": "Eurosport 5",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-5/cover.png",
@@ -127,7 +127,7 @@
       "description": "Scheda grafica personalizzata di Eurosport 5. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:eurosport-6",
+      "id": "tvita-eurosport-6",
       "type": "tv",
       "name": "Eurosport 6",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-6/cover.png",
@@ -141,7 +141,7 @@
       "description": "Scheda grafica personalizzata di Eurosport 6. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:history-channel",
+      "id": "tvita-history-channel",
       "type": "tv",
       "name": "History Channel",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/history-channel/cover.png",
@@ -155,7 +155,7 @@
       "description": "Scheda grafica personalizzata di History Channel. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:mtv",
+      "id": "tvita-mtv",
       "type": "tv",
       "name": "MTV",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/mtv/cover.png",
@@ -169,7 +169,7 @@
       "description": "Scheda grafica personalizzata di MTV. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:nick-jr",
+      "id": "tvita-nick-jr",
       "type": "tv",
       "name": "Nick Jr",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nick-jr/cover.png",
@@ -183,7 +183,7 @@
       "description": "Scheda grafica personalizzata di Nick Jr. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:nickelodeon",
+      "id": "tvita-nickelodeon",
       "type": "tv",
       "name": "Nickelodeon",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/nickelodeon/cover.png",
@@ -197,7 +197,7 @@
       "description": "Scheda grafica personalizzata di Nickelodeon. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-adventure",
+      "id": "tvita-sky-adventure",
       "type": "tv",
       "name": "Sky Adventure",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-adventure/cover.png",
@@ -211,7 +211,7 @@
       "description": "Scheda grafica personalizzata di Sky Adventure. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-arte",
+      "id": "tvita-sky-arte",
       "type": "tv",
       "name": "Sky Arte",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-arte/cover.png",
@@ -225,7 +225,7 @@
       "description": "Scheda grafica personalizzata di Sky Arte. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-atlantic",
+      "id": "tvita-sky-atlantic",
       "type": "tv",
       "name": "Sky Atlantic",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-atlantic/cover.png",
@@ -239,7 +239,7 @@
       "description": "Scheda grafica personalizzata di Sky Atlantic. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-cinema-action",
+      "id": "tvita-sky-cinema-action",
       "type": "tv",
       "name": "Sky Cinema Action",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-action/cover.png",
@@ -253,7 +253,7 @@
       "description": "Scheda grafica personalizzata di Sky Cinema Action. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-cinema-collection",
+      "id": "tvita-sky-cinema-collection",
       "type": "tv",
       "name": "Sky Cinema Collection",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-collection/cover.png",
@@ -267,7 +267,7 @@
       "description": "Scheda grafica personalizzata di Sky Cinema Collection. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-cinema-comedy",
+      "id": "tvita-sky-cinema-comedy",
       "type": "tv",
       "name": "Sky Cinema Comedy",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-comedy/cover.png",
@@ -281,7 +281,7 @@
       "description": "Scheda grafica personalizzata di Sky Cinema Comedy. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-cinema-drama",
+      "id": "tvita-sky-cinema-drama",
       "type": "tv",
       "name": "Sky Cinema Drama",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-drama/cover.png",
@@ -295,7 +295,7 @@
       "description": "Scheda grafica personalizzata di Sky Cinema Drama. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-cinema-family",
+      "id": "tvita-sky-cinema-family",
       "type": "tv",
       "name": "Sky Cinema Family",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-family/cover.png",
@@ -309,7 +309,7 @@
       "description": "Scheda grafica personalizzata di Sky Cinema Family. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-cinema-romance",
+      "id": "tvita-sky-cinema-romance",
       "type": "tv",
       "name": "Sky Cinema Romance",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-romance/cover.png",
@@ -323,7 +323,7 @@
       "description": "Scheda grafica personalizzata di Sky Cinema Romance. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-cinema-stories",
+      "id": "tvita-sky-cinema-stories",
       "type": "tv",
       "name": "Sky Cinema Stories",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-stories/cover.png",
@@ -337,7 +337,7 @@
       "description": "Scheda grafica personalizzata di Sky Cinema Stories. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-cinema-suspense",
+      "id": "tvita-sky-cinema-suspense",
       "type": "tv",
       "name": "Sky Cinema Suspense",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-suspense/cover.png",
@@ -351,7 +351,7 @@
       "description": "Scheda grafica personalizzata di Sky Cinema Suspense. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-cinema-uno",
+      "id": "tvita-sky-cinema-uno",
       "type": "tv",
       "name": "Sky Cinema Uno",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-uno/cover.png",
@@ -365,7 +365,7 @@
       "description": "Scheda grafica personalizzata di Sky Cinema Uno. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-collection",
+      "id": "tvita-sky-collection",
       "type": "tv",
       "name": "Sky Collection",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-collection/cover.png",
@@ -379,7 +379,7 @@
       "description": "Scheda grafica personalizzata di Sky Collection. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-crime",
+      "id": "tvita-sky-crime",
       "type": "tv",
       "name": "Sky Crime",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-crime/cover.png",
@@ -393,7 +393,7 @@
       "description": "Scheda grafica personalizzata di Sky Crime. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-documentaries",
+      "id": "tvita-sky-documentaries",
       "type": "tv",
       "name": "Sky Documentaries",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-documentaries/cover.png",
@@ -407,7 +407,7 @@
       "description": "Scheda grafica personalizzata di Sky Documentaries. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-investigation",
+      "id": "tvita-sky-investigation",
       "type": "tv",
       "name": "Sky Investigation",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-investigation/cover.png",
@@ -421,7 +421,7 @@
       "description": "Scheda grafica personalizzata di Sky Investigation. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-nature",
+      "id": "tvita-sky-nature",
       "type": "tv",
       "name": "Sky Nature",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-nature/cover.png",
@@ -435,7 +435,7 @@
       "description": "Scheda grafica personalizzata di Sky Nature. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-serie",
+      "id": "tvita-sky-serie",
       "type": "tv",
       "name": "Sky Serie",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-serie/cover.png",
@@ -449,7 +449,7 @@
       "description": "Scheda grafica personalizzata di Sky Serie. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-24",
+      "id": "tvita-sky-sport-24",
       "type": "tv",
       "name": "Sky Sport 24",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-24/cover.png",
@@ -463,7 +463,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport 24. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-251",
+      "id": "tvita-sky-sport-251",
       "type": "tv",
       "name": "Sky Sport 251",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-251/cover.png",
@@ -477,7 +477,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport 251. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-252",
+      "id": "tvita-sky-sport-252",
       "type": "tv",
       "name": "Sky Sport 252",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-252/cover.png",
@@ -491,7 +491,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport 252. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-253",
+      "id": "tvita-sky-sport-253",
       "type": "tv",
       "name": "Sky Sport 253",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-253/cover.png",
@@ -505,7 +505,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport 253. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-254",
+      "id": "tvita-sky-sport-254",
       "type": "tv",
       "name": "Sky Sport 254",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-254/cover.png",
@@ -519,7 +519,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport 254. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-255",
+      "id": "tvita-sky-sport-255",
       "type": "tv",
       "name": "Sky Sport 255",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-255/cover.png",
@@ -533,7 +533,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport 255. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-256",
+      "id": "tvita-sky-sport-256",
       "type": "tv",
       "name": "Sky Sport 256",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-256/cover.png",
@@ -547,7 +547,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport 256. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-257",
+      "id": "tvita-sky-sport-257",
       "type": "tv",
       "name": "Sky Sport 257",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-257/cover.png",
@@ -561,7 +561,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport 257. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-258",
+      "id": "tvita-sky-sport-258",
       "type": "tv",
       "name": "Sky Sport 258",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-258/cover.png",
@@ -575,7 +575,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport 258. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-259",
+      "id": "tvita-sky-sport-259",
       "type": "tv",
       "name": "Sky Sport 259",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-259/cover.png",
@@ -589,7 +589,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport 259. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-arena",
+      "id": "tvita-sky-sport-arena",
       "type": "tv",
       "name": "Sky Sport Arena",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-arena/cover.png",
@@ -603,7 +603,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport Arena. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-basket",
+      "id": "tvita-sky-sport-basket",
       "type": "tv",
       "name": "Sky Sport Basket",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-basket/cover.png",
@@ -617,7 +617,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport Basket. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-calcio",
+      "id": "tvita-sky-sport-calcio",
       "type": "tv",
       "name": "Sky Sport Calcio",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-calcio/cover.png",
@@ -631,7 +631,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport Calcio. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-f1",
+      "id": "tvita-sky-sport-f1",
       "type": "tv",
       "name": "Sky Sport F1",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-f1/cover.png",
@@ -645,7 +645,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport F1. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-golf",
+      "id": "tvita-sky-sport-golf",
       "type": "tv",
       "name": "Sky Sport Golf",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-golf/cover.png",
@@ -659,7 +659,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport Golf. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-legend",
+      "id": "tvita-sky-sport-legend",
       "type": "tv",
       "name": "Sky Sport Legend",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-legend/cover.png",
@@ -673,7 +673,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport Legend. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-max",
+      "id": "tvita-sky-sport-max",
       "type": "tv",
       "name": "Sky Sport Max",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-max/cover.png",
@@ -687,7 +687,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport Max. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-mix",
+      "id": "tvita-sky-sport-mix",
       "type": "tv",
       "name": "Sky Sport Mix",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-mix/cover.png",
@@ -701,7 +701,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport Mix. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-motogp",
+      "id": "tvita-sky-sport-motogp",
       "type": "tv",
       "name": "Sky Sport MotoGP",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-motogp/cover.png",
@@ -715,7 +715,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport MotoGP. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-tennis",
+      "id": "tvita-sky-sport-tennis",
       "type": "tv",
       "name": "Sky Sport Tennis",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-tennis/cover.png",
@@ -729,7 +729,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport Tennis. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-sport-uno",
+      "id": "tvita-sky-sport-uno",
       "type": "tv",
       "name": "Sky Sport Uno",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-sport-uno/cover.png",
@@ -743,7 +743,7 @@
       "description": "Scheda grafica personalizzata di Sky Sport Uno. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-tg24",
+      "id": "tvita-sky-tg24",
       "type": "tv",
       "name": "Sky TG24",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-tg24/cover.png",
@@ -757,7 +757,7 @@
       "description": "Scheda grafica personalizzata di Sky TG24. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-uno-plus",
+      "id": "tvita-sky-uno-plus",
       "type": "tv",
       "name": "Sky Uno Plus",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-uno-plus/cover.png",
@@ -771,7 +771,7 @@
       "description": "Scheda grafica personalizzata di Sky Uno Plus. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-uno",
+      "id": "tvita-sky-uno",
       "type": "tv",
       "name": "Sky Uno",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-uno/cover.png",
@@ -785,7 +785,7 @@
       "description": "Scheda grafica personalizzata di Sky Uno. Catalogo visuale: nessun flusso video è fornito."
     },
     {
-      "id": "tvita:sky-voices",
+      "id": "tvita-sky-voices",
       "type": "tv",
       "name": "Sky Voices",
       "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-voices/cover.png",
