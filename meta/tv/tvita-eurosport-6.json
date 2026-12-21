@@ -3,11 +3,11 @@
     "id": "tvita-eurosport-6",
     "type": "tv",
     "name": "Eurosport 6",
-    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-6/cover.png",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-6/logo.png",
     "posterShape": "landscape",
     "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-6/background.png",
     "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-6/logo.png",
-    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-6/cover.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/eurosport-6/logo.png",
     "genres": [
       "Sport"
     ],
