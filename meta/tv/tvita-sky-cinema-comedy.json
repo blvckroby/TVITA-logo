@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "tvita-sky-cinema-comedy",
+    "type": "tv",
+    "name": "Sky Cinema Comedy",
+    "poster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-comedy/cover.png",
+    "posterShape": "landscape",
+    "background": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-comedy/background.png",
+    "logo": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-comedy/logo.png",
+    "landscapePoster": "https://raw.githubusercontent.com/blvckroby/TVITA-logo/main/channel-list/sky-cinema-comedy/cover.png",
+    "genres": [
+      "Cinema"
+    ],
+    "description": "Scheda grafica personalizzata di Sky Cinema Comedy. Catalogo visuale senza flussi video."
+  }
+}
